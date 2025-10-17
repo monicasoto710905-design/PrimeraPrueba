@@ -1,0 +1,14 @@
+Un sistema Lang Graph en lenguaje Python funcional, 
+con un microservicio desarrollado utilizando un framework RAG, 
+junto con sus APIs y endpoints ya definidos para la recuperación de datos. 
+Además, un frontend con una interfaz diseñada con React Native, Next.js, HTML y TypeScript, con un chatbot 
+que maneje historial de mensajes y memoria persistente utilizando el backend de Lang Graph y RAG utilizando 
+herramientas que puedan ejecutarse en un entorno con las siguientes capacidades de cómputo:
+
+Nombre del dispositivo	Salvador
+Procesador	Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz (1.20 GHz)
+RAM instalada	16.0 GB (15.7 GB utilizable)
+Id. del dispositivo	48D3697D-B79A-4E54-802E-BD6797008125
+Id. del producto	00327-30801-78956-AAOEM
+Tipo de sistema	Sistema operativo de 64 bits, procesador x64
+Lápiz y entrada táctil	La entrada táctil o manuscrita no está disponible para esta pantalla
